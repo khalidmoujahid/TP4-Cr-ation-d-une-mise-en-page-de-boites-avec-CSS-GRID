@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TP4 - Mise en page avec CSS Grid</title>
+    <style>
+        /* Styles généraux */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+
+        /* Conteneur principal avec CSS Grid */
+        .container {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        /* Styles pour les boîtes */
+        .box {
+            background-color: #f0f0f0;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            transition: transform 0.3s ease;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .box:hover {
+            transform: scale(1.05);
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+        }
+
+        .box img {
+            width: 100%;
+            height: 200px; /* Hauteur fixe pour toutes les images */
+            object-fit: cover; /* Pour conserver les proportions */
+            border-radius: 5px;
+            margin-bottom: 15px;
+        }
+
+        .box h2 {
+            color: #333;
+            margin-top: 0;
+            margin-bottom: 10px;
+        }
+
+        .box p {
+            color: #666;
+            line-height: 1.5;
+            margin-bottom: 15px;
+            flex-grow: 1; /* Pour que les paragraphes prennent l'espace disponible */
+        }
+
+        .box button {
+            background-color: #4CAF50;
+            color: white; /* Correction de la couleur du texte */
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        .box button:hover {
+            background-color: #45a049;
+        }
+
+        /* Placement spécifique des boîtes dans la grille */
+        .box1 {
+            grid-column: 1 / 2;
+            grid-row: 1 / 2;
+        }
+
+        .box2 {
+            grid-column: 2 / 4;
+            grid-row: 1 / 2;
+        }
+
+        .box3 {
+            grid-column: 1 / 2;
+            grid-row: 2 / 3;
+        }
+
+        .box4 {
+            grid-column: 2 / 3;
+            grid-row: 2 / 3;
+        }
+
+        .box5 {
+            grid-column: 3 / 4;
+            grid-row: 2 / 3;
+        }
+
+        .box6 {
+            grid-column: 1 / 4;
+            grid-row: 3 / 4;
+        }
+
+        .box7 {
+            grid-column: 1 / 2;
+            grid-row: 4 / 5;
+        }
+
+        .box8 {
+            grid-column: 2 / 3;
+            grid-row: 4 / 5;
+        }
+
+        .box9 {
+            grid-column: 3 / 4;
+            grid-row: 4 / 5;
+        }
+
+        /* Responsive design pour les petits écrans */
+        @media (max-width: 768px) {
+            .container {
+                grid-template-columns: 1fr;
+            }
+            
+            .box1, .box2, .box3, .box4, .box5, .box6, .box7, .box8, .box9 {
+                grid-column: 1 / 2;
+            }
+            
+            .box1 {
+                grid-row: 1 / 2;
+            }
+            
+            .box2 {
+                grid-row: 2 / 3;
+            }
+            
+            .box3 {
+                grid-row: 3 / 4;
+            }
+            
+            .box4 {
+                grid-row: 4 / 5;
+            }
+            
+            .box5 {
+                grid-row: 5 / 6;
+            }
+            
+            .box6 {
+                grid-row: 6 / 7;
+            }
+
+            .box7 {
+                grid-row: 7 / 8;
+            }
+
+            .box8 {
+                grid-row: 8 / 9;
+            }
+
+            .box9 {
+                grid-row: 9 / 10;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box box1">
+            <img src="file:///C:/Users/PC/Desktop/image/Image/a9a bo oylili.jpg" alt="a9a bo oylili">
+            <h2>a9a bo oylili</h2>
+            <p>A9A BO OLILI est désigne les matériaux ayant une faible densité et une faible absorption d'eau. Ces matériaux sont conçus pour résister à l'absorption d'humidité tout en maintenant une structure légère.</p>
+            <button>En savoir plus</button>
+        </div>
+        
+        <div class="box box2">
+            <img src="file:///C:/Users/PC/Desktop/image/Image/BAB N'ALI.jpg" alt="Bab n'Ali">
+            <h2>BAB N'ALI</h2>
+            <p>Bab n'Ali (qui signifie "la porte d'Ali" en francais) est une formation rocheuse naturelle emblématique située dans le massif du Jbel Saghro au Maroc.</p>
+            <button>En savoir plus</button>
+        </div>
+        
+        <div class="box box3">
+            <img src="file:///C:/Users/PC/Desktop/image/Image/IKNOEUNE.jpg" alt="IKNOEUNE">
+            <h2>IKNOEUNE</h2>
+            <p>Ikniouen est une commune rurale du Maroc, située dans la province de Tinghir, région de Drâa-Tafilalet. Elle se trouve dans une haute vallée du Djebel Sarhro, à environ 100 km à l'ouest de Ouarzazate.</p>
+            <button>En savoir plus</button>
+        </div>
+        
+        <div class="box box4">
+            <img src="file:///C:/Users/PC/Desktop/image/Image/TA9BILT.jpg" alt="TA9BILT">
+            <h2>TA9BILT</h2>
+            <p>TA9BILT (ⵜⴰⵇⴱⵉⵍⵜ) est un mot berbère (tamazight) qui signifie "tribu". Il désigne une division sociale et territoriale traditionnelle fondamentale dans l'organisation de la société amazighe.</p>
+            <button>En savoir plus</button>
+        </div>
+        
+        <div class="box box5">
+            <img src="file:///C:/Users/PC/Desktop/image/Image/saghro.jpg" alt="Jbel saghro">
+            <h2>Jbel saghro</h2>
+            <p>Le Jbel Saghro (ou Djebel Saghro) est un massif montagneux du Maroc situé dans la partie centrale de l'Anti-Atlas.</p>
+            <button>En savoir plus</button>
+        </div>
+        
+        <div class="box box6">
+            <img src="file:///C:/Users/PC/Desktop/image/Image/TADRART.jpg" alt="TADRART">
+            <h2>TADRART</h2>
+            <p>Tadrart est un mot berbère (tamazight) qui signifie simplement "la montagne". Cependant, dans son usage courant, il désigne plus spécifiquement des paysages montagneux arides et rocheux, souvent caractérisés par des formations géologiques impressionnantes.</p>
+            <button>En savoir plus</button>
+        </div>
+
+        <div class="box box7">
+            <img src="file:///C:/Users/PC/Desktop/image/Image/taknarayt.jpg" alt="taknarayt">
+            <h2>taknariyt</h2>
+            <p>Taknarayt (ⵜⴰⴽⵏⴰⵔⴰⵢⵜ) est un mot berbère (amazighe) qui désigne une sorte de petit sac, de besace ou de pochette traditionnelle.</p>
+            <button>En savoir plus</button>
+        </div>
+
+         <div class="box box8">
+            <img src="file:///C:/Users/PC/Desktop/image/Image/touriste.jpg" alt="touriste">
+            <h2>touriste</h2>
+            <p>Un touriste est une personne qui voyage pour son plaisir, en dehors de son environnement habituel, pour une durée limitée.</p>
+            <button>En savoir plus</button>
+        </div>
+
+        <div class="box box9">
+            <img src="file:///C:/Users/PC/Desktop/image/Image/Z3FRAN.jpg" alt="Z3FRAN">
+            <h2>Z3FRAN</h2>
+            <p>Z3FRAN (ou Z'fran) est un mot d'argot marocain (en darija) qui signifie "fou" ou "dingue". Il est utilisé pour décrire une personne ou un comportement considéré comme irrationnel, excessif, bizarre ou passionné au point d'en être déraisonnable.</p>
+            <button>En savoir plus</button>
+        </div>
+    </div>
+</body>
+</html>
